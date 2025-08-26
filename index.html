@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JFlorez_Films</title>
+  <link rel="stylesheet" href="estilos.css" />
+
+  <!-- Swiper CSS -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  />
+
+  <!-- Lightbox CSS -->
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <!-- HEADER --> 
+ <section class="hero">
+  <nav class="nav">
+    <a href="#" class="logo"></a>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <div id="menu" class="dropdown">
+      <a href="#portfolio">Portafolio</a>
+      <a href="#about">Sobre mí</a>
+      <a href="#contact">Contacto</a>
+    </div>
+  </nav>
+
+  <div class="hero-content">
+    <p>preserving life’s <br>
+          most IMPORTANT <br>
+         days, one story <br>
+            at A TIME.</p>
+    <h1>Bienvenido a mi Portafolio</h1>
+  </div>
+</section>
+
+  <!-- CARRUSEL -->
+  <section id="portfolio" class="portfolio">
+    <h2>Portafolio</h2>
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <a href="fotos/foto1.jpg" data-lightbox="galeria" data-title="Foto 1">
+            <img src="fotos/foto1.jpg" alt="Foto 1">
+          </a>
+        </div>
+        <div class="swiper-slide">
+          <a href="fotos/foto2.jpg" data-lightbox="galeria" data-title="Foto 2">
+            <img src="fotos/foto2.jpg" alt="Foto 2">
+          </a>
+        </div>
+        <div class="swiper-slide">
+          <a href="fotos/foto3.jpg" data-lightbox="galeria" data-title="Foto 3">
+            <img src="fotos/foto3.jpg" alt="Foto 3">
+          </a>
+        </div>
+      </div>
+      <!-- Botones navegación -->
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <!-- Paginación -->
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section id="about" class="about">
+    <h2>Sobre mí</h2>
+    <p>
+      Soy filmmaker y fotógrafo apasionado por capturar emociones reales y
+      momentos auténticos. Mi enfoque es natural y cinematográfico.
+    </p>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contact" class="contact">
+    <h2>Contacto</h2>
+    <form id="contact-form">
+      <input type="text" name="user_name" placeholder="Tu nombre" required />
+      <input type="email" name="user_email" placeholder="Tu correo" required />
+      <textarea name="message" placeholder="Mensaje..." required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+    <p id="form-status"></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 MiEstudio. Todos los derechos reservados.</p>
+    <div class="socials">
+      <a href="#">Instagram</a>
+      <a href="#">YouTube</a>
+      <a href="#">Facebook</a>
+    </div>
+  </footer>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- Lightbox JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@2.6.4/dist/email.min.js"></script>
+  <!-- Script propio -->
+  <script src="script.js"></script>
+</body>
+</html>

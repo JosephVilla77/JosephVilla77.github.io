@@ -1,0 +1,183 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background: rgba(172, 24, 24, 0);
+}
+.nav .logo {
+  font-size: cover2em;
+  color: #fff;
+  text-decoration: none;
+}
+
+.hero {
+  position: relative;
+  min-height: 100vh;              /* se adapta al alto, pero puede crecer */
+  background-image: url(fotos/home.jpg);
+  background-size: cover;         /* hace que la imagen siempre cubra */
+  background-position: center;    /* centra la imagen */
+  background-repeat: no-repeat;   /* evita repeticiones */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden; /* evita que el blur se desborde */
+ 
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("fotos/home.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: brightness(0.5); /* << aquí controlas el brillo */
+  transform: scale(1.1); /* evita bordes feos al difuminar */
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1; /* el texto va encima */
+  color: white;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background: rgba(172, 24, 24, 0);
+}
+.nav .logo {
+  font-size: 2em;
+  color: #fff;
+  text-decoration: none;
+}
+.nav .menu li {
+  list-style: none;
+  display: inline;
+  margin-left: 20px;
+}
+.nav .menu a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+.hero-content {
+  text-align: center;
+  margin-bottom: 20%;
+  color: #fff;
+}
+.hero-content h1 {
+  font-size: 3em;
+  margin-bottom: 20px;
+}
+.btn {
+  padding: 15px 30px;
+  background: #fff;
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Carrusel */
+.portfolio {
+  padding: 60px 20px;
+  text-align: center;
+}
+.portfolio h2 {
+  font-size: 3em;
+  margin-bottom: 40px;
+}
+.swiper {
+  width: 90%;
+  max-width: 1200px; /* más realista que 2000px */
+  height: auto;      /* elimina la altura fija */
+}
+
+.swiper-slide img {
+  width: 100%;
+  height: auto;       /* deja que la altura se ajuste sola */
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.swiper-slide img:hover {
+  transform: scale(1.03);
+}
+
+/* Sobre mí */
+.about {
+  padding: 60px 20px;
+  background: #fafafa;
+  text-align: center;
+}
+.about h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+.about p {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Contacto */
+.contact {
+  padding: 60px 20px;
+  text-align: center;
+}
+.contact h2 {
+  font-size: 3em;
+  margin-bottom: 20px;
+}
+.contact form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+.contact input,
+.contact textarea {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px;
+}
+.contact button {
+  padding: 10px 20px;
+  background: #333;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+#form-status {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Footer */
+.footer {
+  padding: 40px 20px;
+  background: #222;
+  color: #fff;
+  text-align: center;
+}
+.footer .socials a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
